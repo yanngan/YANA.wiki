@@ -1,7 +1,7 @@
 # Lidor Eliyahu Shelef
 
 
-# Yisrael Bar Or
+# Yisrael Bar-Or
 
 
 
