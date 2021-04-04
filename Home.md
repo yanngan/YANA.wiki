@@ -1,1 +1,1 @@
-Welcome to the YANA wiki!
+Yana - You are not alone
