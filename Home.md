@@ -1,6 +1,6 @@
 Yana - You are not alone
 
-
+![logo+text](https://github.com/yanngan/YANA/blob/master/assets/yana-logoAndText.jpg)
 
 https://www.instagram.com/y.a.n.a_together/
 
