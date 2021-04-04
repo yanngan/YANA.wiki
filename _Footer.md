@@ -1,1 +1,1 @@
-[instegram]( https://www.instagram.com/y.a.n.a_together/)
+[-->instegram]( https://www.instagram.com/y.a.n.a_together/)
