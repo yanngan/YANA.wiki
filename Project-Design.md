@@ -1,12 +1,12 @@
-# USE CASE
+## USE CASE
 
 ![use case UML](https://github.com/yanngan/YANA/blob/master/use-case.png)
 
 
 
-# Requirements
+## Requirements
 
-## Functional Requirements
+### Functional Requirements
 
 * sign in with facebook api
 * run on android
@@ -24,7 +24,7 @@
 
 
 
-## Non-Functional Requirements
+### Non-Functional Requirements
 
 
 * app open in 3 sec
