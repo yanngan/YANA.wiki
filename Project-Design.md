@@ -8,11 +8,11 @@
 
 ### Functional Requirements
 
-* sign in with facebook api
-* run on android
-* run on iOS
+* sign in with Facebook API
+* run on android (minimum API 23/24)
+* run on iOS (minimum iOS 7/8)
 * user interface
-* admin interface (control and manangment)
+* admin interface (control and management)
 * user can open activity
 * user can join activity
 * user can see all open activity on list
