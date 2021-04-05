@@ -14,5 +14,5 @@ Developers(hop on to the Team Details page for more):<br>
 
 ## Wiki Pages
 * [Home](https://github.com/yanngan/YANA/wiki)
-* [Team Details](https://github.com/yanngan/YANA/wiki/Developer-Team)
 * [Project-Design](https://github.com/yanngan/YANA/wiki/Project-Design)
+* [Team Details](https://github.com/yanngan/YANA/wiki/Developer-Team)
