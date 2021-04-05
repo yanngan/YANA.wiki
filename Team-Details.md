@@ -9,6 +9,7 @@
 
 
 # Jonas Sperling
+[Linkedin](https://www.linkedin.com/in/jonas-s-32927b20b/)<br>
 [GitHub](https://github.com/Jonyser)
 
 
