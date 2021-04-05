@@ -1,4 +1,4 @@
-# ** Yana - You are not alone**
+#Yana - You are not alone
 
 
 YANA is a social initiative intended to fight against loneliness amongst young adults ages 18-35. This project is meant to help people create new social circles within safe spaces (which is essentially your business). This project will take place through an app where young adults can update their location in any of the YANA supporting businesses, and invite friends to come and join then for a meeting/drink/meal etc. We are looking for the participation of as many different types of businesses from different places in Israel in order to maximize exposure.
