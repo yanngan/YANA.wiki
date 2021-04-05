@@ -9,7 +9,6 @@ Developers:<br>
 * Yann Moshe Ganem
 * Yisrael Bar-Or
 * Jonas Sperling 
-<br>
 ( All will contribute to the development and coding process )
 
 ## Wiki Pages
