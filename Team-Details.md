@@ -1,17 +1,19 @@
 # Lidor Eliyahu Shelef
-Third year student of software engineering B.SC at Jerusalem college of engineering, Israel<br>
 [Linkedin](https://www.linkedin.com/in/lidor-e-s/)<br>
 [GitHub](https://github.com/LidorPrototype)
 
 
 # Yisrael Bar-Or
-
+[Linkedin](https://www.linkedin.com/in/yisrael-bar-7534a842/)<br>
+[GitHub](https://github.com/yisrael35)
 
 
 # Jonas Sperling
 
 
 # Yann Ganem
-Third year student of software engineering B.SC at Jerusalem college of engineering, Israel<br>
 [Linkedin](www.linkedin.com/in/yann-ganem-00ab02183)<br>
 [GitHub](https://github.com/yanngan)
+
+
+### We are all third year students of software engineering B.SC at Jerusalem college of engineering, Israel<br>
