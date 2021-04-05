@@ -1,4 +1,7 @@
 # Lidor Eliyahu Shelef
+Third year student B.SC/E at Jerusalem college of engineering, Israel<br>
+[Linkedin](https://www.linkedin.com/in/lidor-e-s/)<br>
+[GitHub](https://github.com/LidorPrototype)
 
 
 # Yisrael Bar-Or
