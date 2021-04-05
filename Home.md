@@ -8,7 +8,7 @@ The app will allow locating a social circle or social gathering near the locatio
 <br>
 
 ## Our development team:
-Developers(hop on to the Team Details page for more):<br>
+Developers ( hop on to the Team Details page for more ):<br>
 * Lidor Eliyahu Shelef
 * Yann Moshe Ganem
 * Yisrael Bar-Or
