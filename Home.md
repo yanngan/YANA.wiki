@@ -10,7 +10,7 @@ Developers:<br>
 * Yisrael Bar-Or
 * Jonas Sperling 
 
-####( All will contribute to the development and coding process )
+###( All will contribute to the development and coding process )
 
 ## Wiki Pages
 * [Home](https://github.com/yanngan/YANA/wiki)
