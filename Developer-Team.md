@@ -12,6 +12,6 @@ Third year student of software engineering B.SC at Jerusalem college of engineer
 
 
 # Yann Ganem
-Third year S.E student at J.C.E Israel<br>
+Third year student of software engineering B.SC at Jerusalem college of engineering, Israel<br>
 [Linkedin](www.linkedin.com/in/yann-ganem-00ab02183)<br>
 [GitHub](https://github.com/yanngan)
