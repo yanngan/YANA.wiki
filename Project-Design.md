@@ -3,7 +3,6 @@
 ![use case UML](https://github.com/yanngan/YANA/blob/master/use-case.png)
 
 
-
 ## Requirements
 
 ### Functional Requirements
@@ -22,13 +21,15 @@
 * admin can add event to board
 
 
-
-
 ### Non-Functional Requirements
-
 
 * app open in 3 sec
 * easy to sign in (max 10 step)
 * easy to log in (keep the login open, in case of log out use facebook log-in max 4 step)
 * use firebase  for DB
 * use firebase for admin action
+
+
+### Risk Assessment ( Main Risk )
+
+* Risk 1
