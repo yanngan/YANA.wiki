@@ -31,5 +31,5 @@
 
 
 ### Risk Assessment ( Main Risk )
+![Risk Assessment](https://github.com/yanngan/YANA/blob/master/Risk%20Assessment.png)
 
-* Risk 1
