@@ -1,4 +1,4 @@
-# _Icon Colors Palette _
+# Icon Colors Palette
     - Pink/Purple   
                From:  ->   #ed207b   ->   RGB(237, 32, 123)   ->   HSB(333°, 86%, 93%)
                To:    ->   #d6195d   ->   RGB(214, 25, 93)    ->   HSB(338°, 88%, 84%)
