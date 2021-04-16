@@ -14,9 +14,12 @@ Developers ( hop on to the Team Details page for more ):<br>
 * Yisrael Bar-Or
 * Jonas Sperling 
 
-**( All will contribute to the development and coding process )**
-
 ## Wiki Pages
 * [Home](https://github.com/yanngan/YANA/wiki)
-* [Project-Design](https://github.com/yanngan/YANA/wiki/Project-Design)
-* [Team Details](https://github.com/yanngan/YANA/wiki/Developer-Team)
+* [Application Flow and Architecture](https://github.com/yanngan/YANA/wiki/Application-Flow-and-Architecture)
+* [Class Design](https://github.com/yanngan/YANA/wiki/Class-Design)
+* [Database Design](https://github.com/yanngan/YANA/wiki/Database-Design)
+* [Project Design](https://github.com/yanngan/YANA/wiki/Project-Design)
+* [Screens](https://github.com/yanngan/YANA/wiki/Screens)
+* [Styles](https://github.com/yanngan/YANA/wiki/Styles)
+* [Team Details](https://github.com/yanngan/YANA/wiki/Team-Details)
