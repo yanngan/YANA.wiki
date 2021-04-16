@@ -21,4 +21,7 @@ Styles ( Color Palette, Fonts, Animations, Style[Square, round])
     - Pictures:               14px  ->  128px
 #### Border Width
     - Generally 2px -> 5px
+#### Animations
+    - Fade in / out:    2s    ->  5s
+    - Slide in / out:   2.5s  ->  6s
 
