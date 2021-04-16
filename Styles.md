@@ -24,4 +24,8 @@ Styles ( Color Palette, Fonts, Animations, Style[Square, round])
 #### Animations
     - Fade in / out:    2s    ->  5s
     - Slide in / out:   2.5s  ->  6s
+#### Shadows
+    - Always to the right and bottom
+          - Dark background   1px  ->  3px
+          - Light background  1px  ->  4.5px
 
