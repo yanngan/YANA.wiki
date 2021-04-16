@@ -1,4 +1,5 @@
 # Application Flow & Architecture
+
 ## Flow:
 ### User Registration
 * User open the application
@@ -41,5 +42,6 @@
 * Post is created!
 
 
-
+## Architecture:
+![](https://github.com/yanngan/YANA/blob/master/Architecture.png?raw=true)
 
