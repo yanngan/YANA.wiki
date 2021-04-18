@@ -14,6 +14,9 @@ Styles ( Color Palette, Fonts, Animations, Style[Square, round])
     - #e8c264 -> #e9c46a -> #ebcb7a -> #eed490
     - #f39e58 -> #f4a261 -> #f5ac70 -> #f7ba88
     - #e76a4b -> #e76f51 -> #ea7d62 -> #ed9078
+#### List type
+    - Bullets only
+    - 1 tab incline in sub tabs
 #### Border Radius
     - Submit type buttons:    6px   ->  14px
     - Login / Signup:         12px  ->  24px
