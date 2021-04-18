@@ -2,9 +2,6 @@
 
 ![use case UML](https://github.com/yanngan/YANA/blob/master/use-case.png)
 
-## USE CASE Templates
-here will be the use case templates
-
 ## Requirements
 
 ### Functional Requirements
@@ -35,3 +32,21 @@ here will be the use case templates
 ### Risk Assessment ( Main Risk )
 ![Risk Assessment](https://github.com/yanngan/YANA/blob/master/Risk%20Assessment.png)
 
+
+## USE CASE Templates
+Name : Withdraw Cash
+Brief Description – Withdraw cash from an approved account using an ATM machine 
+Actor : Client, Bank
+Pre-conditions :  User already logged-in ;  A menu is active with ‘withdraw’ option
+Basic Flow:
+	(1) Client initiates this use case by selecting ‘withdraw’
+	(2) System get all the accounts (use case get Account)
+	(3) System displays all the accounts and prompts to select any one
+	(3) Client selects one account
+    (4) System prompts for the amount
+	(5) Client indicate an amount
+	(6) System issues money, update record, and confirms
+Alternative flow:
+   (3) & (4) System selects the only one available account
+Exception  Flow- (6) requested amount is bigger than balance, system display message 
+Post-conditions : Amount is deducted from user’s account
