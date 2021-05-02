@@ -1,12 +1,18 @@
 
-# Page 1
+# Welcome Page
 
-# Page 2
+# Login Page
 
-# Page 3
+# Signup Page
 
-# Page 4
+# Map Page
 
-# Page 5
+# Settings Page
 
-# Page 6
+# Search Page
+
+# Chats List / My Locations Page
+
+# Individual Chat Page
+
+# Bulletin Board Page
