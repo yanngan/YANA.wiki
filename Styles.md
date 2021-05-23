@@ -9,11 +9,11 @@ Styles ( Color Palette, Fonts, Animations, Style[Square, round])
              From:  ->   #f6ed54   ->   RGB(246, 237, 84)   ->   HSB(57°, 66%, 96%)
              To:    ->   #f0c804   ->   RGB(240, 200, 4)    ->   HSB(50°, 98%, 94%)
 #### Recommended Extra Platte ( Order is dark to light, read it as column, each column works together )
-    - #203b46 -> #264653 -> #284a57 -> #305969        --> Dark Blue Area
-    - #258d81 -> #2a9d8f -> #2ba193 -> #30b5a6        --> Turquoise Area
-    - #e8c264 -> #e9c46a -> #ebcb7a -> #eed490        --> Gold Area
-    - #f39e58 -> #f4a261 -> #f5ac70 -> #f7ba88        --> Orange Fade Area
-    - #e76a4b -> #e76f51 -> #ea7d62 -> #ed9078        --> Red Fade Area
+    - #203b46 -> #264653 -> #284a57 -> #305969 -> #38687a -> #40788c -> #48879d       --> Dark Blue Area
+    - #258d81 -> #2a9d8f -> #2ba193 -> #30b5a6 -> #36c9b8 -> #4acfbf -> #5ed4c6       --> Turquoise Area
+    - #e8c264 -> #e9c46a -> #ebcb7a -> #eed490 -> #f1dca7 -> #f5e5bd -> #f8eed3       --> Gold Area
+    - #f39e58 -> #f4a261 -> #f5ac70 -> #f7ba88 -> #f8c8a0 -> #fad5b8 -> #fce3cf       --> Orange Fade Area
+    - #e76a4b -> #e76f51 -> #ea7d62 -> #ed9078 -> #f0a28f -> #f3b5a5 -> #f6c7bc       --> Red Fade Area
 #### List type
     - Bullets only
     - 1 tab incline in sub tabs
