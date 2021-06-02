@@ -9,7 +9,7 @@ The app will allow locating a social circle or social gathering near the locatio
 
 ## Our development team:
 Developers ( hop on to the [Team](https://github.com/yanngan/YANA/wiki/Team-Details) Details page for more ):<br>
-* Lidor Eliyahu Shelef
+* Lidor Eliyahu Shelef (Team Leader)
 * Yann Moshe Ganem
 * Yisrael Bar-Or
 * Jonas Sperling 
