@@ -1,4 +1,4 @@
-# Lidor Eliyahu Shelef
+# Lidor Eliyahu Shelef (Team Leader)
 [Linkedin](https://www.linkedin.com/in/lidor-e-s/)<br>
 [GitHub](https://github.com/LidorPrototype)
 
